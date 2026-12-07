@@ -26,7 +26,7 @@ Examples and starting points for building workloads on the [Admiral](https://adm
 
 The examples included in this repository are simple, self-contained demonstrations of how to build and package OCI workload images. They show the basics of startup, device access, graphics, audio, and networking.
 
-For more sophisticated applications, the separate public `workload-*` repositories below provide starting points for robotics with Copper or ROS 2, CUDA workloads, edge AI, and other complete applications.
+For more sophisticated applications, the separate public `workload-*` repositories below provide starting points for robotics with Copper, Dora, or ROS 2, CUDA workloads, edge AI, and other complete applications.
 
 ## Included Examples
 
@@ -48,6 +48,7 @@ These standalone repositories go beyond the simple build examples above. They pr
 | [workload-copper](https://github.com/AdmrlOS/workload-copper) | Copper robotics with a simulated warehouse rover, native control, telemetry, recordings, and verified replay. |
 | [workload-copper-flight](https://github.com/AdmrlOS/workload-copper-flight) | Copper flight simulation with native physics, CPU/CUDA policy inference, and a browser mission monitor. |
 | [workload-cuda-debug](https://github.com/AdmrlOS/workload-cuda-debug) | CUDA compute and driver diagnostics for NVIDIA Jetson, including runtime and PTX JIT checks. |
+| [workload-dora-edgewire](https://github.com/AdmrlOS/workload-dora-edgewire) | Dora dataflow for simulated arm teleoperation over Admiral EdgeWire, with pick-and-place, motion recording, and Foxglove replay. |
 | [workload-embedded-browser](https://github.com/AdmrlOS/workload-embedded-browser) | Reusable ARM64 WPE WebKit base for embedded kiosks, dashboards, and signage on Allwinner T527. |
 | [workload-jukebox](https://github.com/AdmrlOS/workload-jukebox) | AirPlay and Spotify Connect audio workload with configurable outputs and a local dashboard. |
 | [workload-nixos-demo](https://github.com/AdmrlOS/workload-nixos-demo) | NixOS userspace with systemd, on-device LLM chat, and CUDA integration on NVIDIA Jetson. |
